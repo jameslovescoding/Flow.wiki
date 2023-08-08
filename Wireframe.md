@@ -65,11 +65,13 @@ The user could like or dislike a song anywhere as long as there's a like button.
 
 ## Comment on a song
 
-The user could comment on a song in the song list or the player.
+The user could comment on a song in the song list or the player. The comments are shown under the comment form.
+![comment a song](https://github.com/jameslovescoding/Flow/blob/main/database_schema/15_comment_a_song.png?raw=true)
 
-## Update Comment
+## Update Comment and Delete Comment
 
-## Delete Comment
+Update and Delete a comment using the button. When the mouse hovers over the comment created by the user, the button is shown.
+![edit and delete comment](https://github.com/jameslovescoding/Flow/blob/main/database_schema/16_comment_delete.png?raw=true)
 
 ## View all playlists of a user
 
