@@ -106,3 +106,7 @@ Edit other information on the playlist
 ![Edit playlist information](https://github.com/jameslovescoding/Flow/blob/main/database_schema/21_edit_playlist_info.png?raw=true)
 
 ## Delete a playlist
+
+Delete a playlist using the button in the drop-down menu
+
+![Delete a playlist](https://github.com/jameslovescoding/Flow/blob/main/database_schema/23_delete_playlist.png?raw=true)
