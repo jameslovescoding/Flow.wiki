@@ -10,7 +10,7 @@ Step 1: enter your email to check if it exists.
 
 ![log-in-first-step](https://github.com/jameslovescoding/Flow/blob/main/database_schema/Wireframe_02_login_sign_up.png?raw=true)
 
-Step 2: enter your password.
+Step 2: If the email exists, show a welcome message and ask for the password.
 
 ![log-in-step-two](https://github.com/jameslovescoding/Flow/blob/main/database_schema/Wireframe_03_login_welcome_back.png?raw=true)
 
@@ -21,7 +21,7 @@ Step 1: enter your email to check if it exists.
 
 ![sign-up-step-1](https://github.com/jameslovescoding/Flow/blob/main/database_schema/Wireframe_02_login_sign_up.png?raw=true)
 
-Step 2: set your password.
+Step 2: If the email does not exist, set the password.
 
 ![sign-up-step-2](https://github.com/jameslovescoding/Flow/blob/main/database_schema/Wireframe_04_sign_up_choose_password.png?raw=true)
 
@@ -29,13 +29,14 @@ Step 2: set your password.
 
 ## Upload song
 
-Provide the user form to upload song. To make things simple, we make all songs uploaded public.
+Provide the user form to upload song. To make things simple, we make all songs uploaded public. We want to limit the monthly upload quote to 5 songs to protect our AWS.
+
 ![Before uploading](https://github.com/jameslovescoding/Flow/blob/main/database_schema/07_upload_music.png?raw=true)
 
-During the uploading, the form should show the progress of the uploading, user can edit other information but submit button is disabled.
+During the uploading, the form should show the progress of the uploading, and user can continue to edit other information but submit button is disabled.
 ![During Uploading](https://github.com/jameslovescoding/Flow/blob/main/database_schema/08_upload_in_porgress.png?raw=true)
 
-After the uploading, submit button is enabled and allows the user to submit the entire form with other information about this song.
+After the uploading, submit button is enabled and allows the user to submit the entire form with other information about this song. After the user submit all information, show the redirect information, let the user decide what to do. The user could continue to upload, or go to the song to view it.
 ![After uploading complete](https://github.com/jameslovescoding/Flow/blob/main/database_schema/09_after_loading_complete.png?raw=true)
 
 ## Update song
