@@ -11,3 +11,4 @@ Flow app will have the following features and bonus features:
 5. Bonus: WaveForms
 6. Bonus: Search
 
+Songs, Comments and Playlists will have full CRUD, and Likes has partial full CRUD.
