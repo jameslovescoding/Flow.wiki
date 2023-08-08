@@ -2,6 +2,8 @@
 
 Flow is a clone project for [Soundcloud](https://www.soundcloud.com/)
 
+Flow will have the following features and bonus features:
+
 ## Songs
 
 * Users should be able to view all Songs.
