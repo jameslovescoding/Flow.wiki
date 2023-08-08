@@ -35,6 +35,8 @@ Flow app will have the following features and bonus features:
 
 ## Playlists
 
+* Users should be able to create a new playlist.
+* Users should be able to delete a playlist.
 * Users should be able to view all of their playlists.
 * Users should be able to add a song to one of their playlists.
 * Users should be able to remove a song from a playlist.
