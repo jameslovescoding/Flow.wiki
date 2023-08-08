@@ -1,8 +1,12 @@
-# This is the backend database schema of Flow
+# Database Schema
+
+This is the backend database schema of Flow
 
 ![database schema](https://github.com/jameslovescoding/Flow/blob/main/database_schema/Screenshot%202023-08-08%20at%202.18.28%20PM.png?raw=true)
 
-## The database schema is generated using [dbdiagram.io](https://dbdiagram.io/home)
+## Source Code
+
+The database schema is generated using [dbdiagram.io](https://dbdiagram.io/home)
 
 ```
 Table users {
